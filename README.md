@@ -2,7 +2,7 @@
 
 👨‍💻 I'm a Fullstack (Front-end) developor with Node.js and TypeScript over 10 years.
 
-📮 More information see [hotoo.co](https://hotoo.co/en-US/index.html) and [LinkedIn](https://www.linkedin.com/in/hotoo/) page, take it easy to [contact me](mailto:hotoo.cn@gmail.com).
+📮 More information see [hotoo.dev](https://hotoo.dev/en-US/index.html) and [LinkedIn](https://www.linkedin.com/in/hotoo/) page, take it easy to [contact me](mailto:hotoo.cn@gmail.com).
 
 ```
                      {/ ． ．\}
